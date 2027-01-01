@@ -33,6 +33,9 @@ The chassis, sensor holders and pulley were designed in Fusion 360 and 3D printe
 2. Wire the parts to the pins listed at the top of the sketch.
 3. Upload `line_follower/line_follower.ino` to an Arduino Uno.
 
-## Report
+## Files
 
-[Full report](https://drive.google.com/file/d/1KGrHzA3r_-2wM1AXsZCrjFCpZbN39x6H/view)
+| File | What it is |
+|---|---|
+| `line_follower/line_follower.ino` | Code that runs on the robot |
+| `docs/report.pdf` | Report |
