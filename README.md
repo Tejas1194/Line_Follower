@@ -2,7 +2,7 @@
 
 An Arduino robot that follows a black line. When something blocks the way, it stops, picks the object up with an electromagnet, moves it off the line and carries on.
 
-Team project for MS 101 at IIT Bombay (December 2022 to April 2023), by Ashmit Kumar, Aditya Changal, Siddhi Deshpande, Tejas Wandile, Rutvik Rathva and Rohan Kumar. I made the CAD models of the chassis, sensor holder and pulley, helped debug the line-following code, and built the pulley circuit with Rohan.
+Team project (six people) for MS 101 at IIT Bombay, December 2022 to April 2023. I made the CAD models of the chassis, sensor holder and pulley, worked on the line-following algorithm and code, and helped build the pulley circuit.
 
 ## How it works
 
